@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets (download instructions in README.md)
+icv83551/datasets/
+
+# Submission archives
+*.zip
+*.pdf
